@@ -1,7 +1,0 @@
-Peptide_Sequence,Source_Antigen,Type,MHC_Percent_Rank,VaxiJen_Score,Allergenicity,Toxicity
-AILGVSIAV,ClfA,CTL,0.213,0.92080404282762,Non-Allergen,Non-Toxin
-RLLEFYLAM,NY-ESO-1,CTL,0.299,0.62606889632012,Non-Allergen,Non-Toxin
-EIIEGEFSV,ClfA,CTL,0.664,0.59576939033345,Non-Allergen,Non-Toxin
-SLLMWITQC,NY-ESO-1,CTL,0.899,0.52739523652238,Non-Allergen,Non-Toxin
-QQLSLLMWI,NY-ESO-1,CTL,1.756,1.06306134288571,Non-Allergen,Non-Toxin
-QKAGYTAVVSHRSGE,ClfA,HTL,0.33,1.05260001617364,Non-Allergen,Non-Toxin
